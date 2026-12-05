@@ -36,8 +36,8 @@ jobs:
 
       - name: Verify Linux artifact checksum
         run: |
-          brew fetch --cask --os linux --arch intel yasan-org/tap/kepko-sample yasan-org/tap/toolkit-sample
-          brew fetch --cask --os linux --arch arm yasan-org/tap/kepko-sample yasan-org/tap/toolkit-sample
+          brew fetch --cask --os linux --arch intel yasan-org/tap/kepko-sample yasan-org/tap/orbit-compose-multiplatform-catalog yasan-org/tap/toolkit-sample
+          brew fetch --cask --os linux --arch arm yasan-org/tap/kepko-sample yasan-org/tap/orbit-compose-multiplatform-catalog yasan-org/tap/toolkit-sample
 
   test-linux:
     strategy:
@@ -53,9 +53,10 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install casks
-        run: brew install --cask yasan-org/tap/kepko-sample yasan-org/tap/toolkit-sample
+        run: brew install --cask yasan-org/tap/kepko-sample yasan-org/tap/orbit-compose-multiplatform-catalog yasan-org/tap/toolkit-sample
 
       - name: Check installed launchers
         run: |
           test -x "$(brew --prefix)/bin/kepko-sample"
+          test -x "$(brew --prefix)/bin/orbit-compose-multiplatform-catalog"
           test -x "$(brew --prefix)/bin/toolkit-sample"

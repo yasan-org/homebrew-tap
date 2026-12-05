@@ -24,7 +24,7 @@ brew untap yasan-org/tap
 brew install --cask yasan-org/tap/orbit-compose-multiplatform-catalog
 ```
 
-Available on macOS (Apple Silicon).
+Available on macOS (Apple Silicon) and Linux (x86_64 and arm64). On Linux, launch it with `orbit-compose-multiplatform-catalog`.
 
 ### [Kepko sample app](https://github.com/yasan-org/kepko)
 
