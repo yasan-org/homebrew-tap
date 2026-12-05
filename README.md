@@ -32,7 +32,7 @@ Available on macOS (Apple Silicon).
 brew install --cask yasan-org/tap/kepko-sample
 ```
 
-Available on macOS (Apple Silicon) and Linux (x86_64). On Linux, launch it with `kepko-sample`.
+Available on macOS (Apple Silicon) and Linux (x86_64 and arm64). On Linux, launch it with `kepko-sample`.
 
 ### [Toolkit sample app](https://github.com/yasan-org/toolkit)
 
@@ -40,7 +40,7 @@ Available on macOS (Apple Silicon) and Linux (x86_64). On Linux, launch it with 
 brew install --cask yasan-org/tap/toolkit-sample
 ```
 
-Available on macOS (Apple Silicon) and Linux (x86_64). On Linux, launch it with `toolkit-sample`.
+Available on macOS (Apple Silicon) and Linux (x86_64 and arm64). On Linux, launch it with `toolkit-sample`.
 
 ## First launch on macOS
 
