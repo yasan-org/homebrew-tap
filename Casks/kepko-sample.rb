@@ -1,10 +1,10 @@
 cask "kepko-sample" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.8.4"
-  sha256 arm:          "d62925e9d846df1ecfb642316466fc9a923f4d6528a3555b571b28a1a3efe519",
-         arm64_linux:  "82b39047746eb390fae24eb2a8eca05893f402d4e52d0e1cb1adfbe40bdaf19a",
-         x86_64_linux: "c9e7f1c082bde492fdf598cbc75c629df0c33714323d1f7c317f564c1c9f96d4"
+  version "1.8.7"
+  sha256 arm:          "5710c8750c6c6ac95cca249e95acc896c4e669627441955dfc82c4d0d5f6681a",
+         arm64_linux:  "a7830c02cdcc106a9b70c5c57599a64cce4ffca7fd51305378f275972aec4d53",
+         x86_64_linux: "eee0b866bba62477c26b110ed9633ca435b7b1d33711a4dcc69ef65be8eedc5a"
 
   on_macos do
     url "https://github.com/yasan-org/kepko/releases/download/#{version}/kepko-sample-macos-#{version}.dmg"
